@@ -10,6 +10,26 @@ require internet access. Model prompts (including supplied applicant facts and,
 for vision tasks, screenshots) go through your selected harness to its model
 service under that harness's account, limits, and billing. This is not offline inference.
 
+## Background
+
+The original version of AutoApply ran its browser sessions on Browserbase and
+used Jev's API as a fast "first brain" for classifying and sorting before the
+main model did the heavier work. This version replaces both with a fully local
+setup, so people who don't have those services can still use the tool: the
+browser is local Chrome/Chromium through Playwright, and the first-pass checks
+run through the same Codex CLI or Claude Code harness as everything else
+(`app/system_one.py`). Some names left over from the original, such as the
+`browserbase_sessions` table, are kept only so older databases keep working.
+
+## What to expect
+
+This is not a plug-and-play tool. Getting it running on your own machine will
+most likely take some configuration and fiddling. It also gets better with use:
+give it about a week of adding your own personal information, answering the
+questions it holds for you, and building up a database of the companies you
+have applied to. Early runs will stop to ask more often and fit less well.
+It is about giving it time.
+
 ## Setup
 
 Requires Python 3.10+, Git, and either an authenticated Codex CLI or Claude Code.
