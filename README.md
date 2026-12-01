@@ -120,3 +120,9 @@ See [HOW_IT_WORKS.md](HOW_IT_WORKS.md) for the pipeline and storage behavior.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup, the checks to
 run before a pull request, and the privacy rules for commits and tests.
+
+## License
+
+Released under the [MIT License](LICENSE). The bundled postal-code data in
+`data/US.zip` comes from GeoNames under CC BY 4.0; see
+[data/README.md](data/README.md).
