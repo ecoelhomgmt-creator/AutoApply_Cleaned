@@ -1,0 +1,124 @@
+# Fictional example. Copy to the corresponding .yaml filename and customize.
+contact:
+  first_name: Alex
+  last_name: Morgan
+  preferred_name: ''
+  email: alex.morgan@example.com
+  phone: 202-555-0142
+  linkedin: ''
+  website: ''
+  github: ''
+address:
+  line1: 123 Example Street
+  city: New York
+  state: NY
+  zip: '10001'
+  country: United States
+work_authorization:
+  authorized_us: true
+  needs_sponsorship: false
+  over_18: true
+  citizenship: United States
+  permanent_residence: ''
+  security_clearance: ''
+  willing_to_relocate: false
+  drivers_license: false
+  currently_employed: false
+eeo:
+  gender: Decline to self-identify
+  race: Decline to self-identify
+  hispanic_latino: Decline to self-identify
+  veteran: Decline to self-identify
+  disability: Decline to self-identify
+  sexual_orientation: Decline to self-identify
+  transgender: Decline to self-identify
+preferences:
+  desired_titles:
+  - Implementation Specialist
+  - Customer Success Manager
+  work_type:
+  - remote
+  commute_origin_zip: '10001'
+  search_radius_miles: 30
+  salary_min: 60000
+  experience_level: mid
+  start_date: Two weeks from offer
+  excluded_companies: []
+  interviewing_companies: []
+  browser: local
+  sources:
+  - boards
+  allow_account_creation: false
+  watch_main_inbox: false
+  save_page_snapshots: false
+  check_materials: always
+  resume_mode: template
+  resume_file: ''
+  triage_model: 'off'
+summary: Fictional applicant demonstrating onboarding and implementation workflows.
+experience:
+- company: Example Systems
+  title: Implementation Specialist
+  start: '2024'
+  end: '2025'
+  location: Remote
+  bullets:
+  - Coordinated 5 customer onboarding projects with documented milestones and clear
+    ownership across delivery teams.
+  - Prepared weekly implementation updates that recorded customer questions, open
+    risks, and follow-up actions.
+  - Mapped customer records between source and destination fields before validating
+    the completed data import.
+  - Documented repeatable support procedures and maintained a shared library of troubleshooting
+    instructions.
+  - Trained customer teams on product workflows using guided demonstrations and structured
+    practice exercises.
+  - Reviewed account setup requests for missing information and routed exceptions
+    to the appropriate team.
+  - Tracked onboarding progress through a shared dashboard and kept customer stakeholders
+    informed of changes.
+  - Tested REST integrations in a staging environment and recorded reproducible steps
+    for reported defects.
+  - Collaborated with support and engineering teams to investigate customer issues
+    and verify proposed fixes.
+  - Maintained accurate handoff notes so teammates could continue customer work without
+    repeating discovery.
+- company: Demo Services
+  title: Customer Support Associate
+  start: '2022'
+  end: '2024'
+  location: Remote
+  bullets:
+  - Coordinated 5 customer onboarding projects with documented milestones and clear
+    ownership across delivery teams.
+  - Prepared weekly implementation updates that recorded customer questions, open
+    risks, and follow-up actions.
+- company: Sample Operations
+  title: Operations Assistant
+  start: '2021'
+  end: '2022'
+  location: Remote
+  bullets:
+  - Coordinated 5 customer onboarding projects with documented milestones and clear
+    ownership across delivery teams.
+  - Prepared weekly implementation updates that recorded customer questions, open
+    risks, and follow-up actions.
+licenses: []
+languages:
+- language: English
+  level: Fluent
+technical:
+- Python
+- SQL
+- REST APIs
+skills:
+  Domain:
+  - Customer onboarding
+  - Implementation
+  Technical:
+  - Python
+  - SQL
+education:
+- degree: Bachelor of Science
+  school: Example University
+  year: '2021'
