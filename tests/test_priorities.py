@@ -165,10 +165,14 @@ class CommissionFilterTest(unittest.TestCase):
 
 class PersonIsolationTest(unittest.TestCase):
     def test_someone_else_never_reads_the_owners_mailbox(self):
-        from unittest.mock import patch
+        from unittest.mock import MagicMock, patch
+        # A stand-in registry module: winreg exists only on Windows, and the
+        # lookup is skipped entirely elsewhere.
+        registry = MagicMock()
+        registry.QueryValueEx.side_effect = OSError
         with patch.object(db, "PERSON", "other"), \
                 patch.dict("os.environ", {"GMAIL_USER": "owner@example.com", "GMAIL_USER_OTHER": ""}), \
-                patch("winreg.QueryValueEx", side_effect=OSError, create=True):
+                patch.dict("sys.modules", {"winreg": registry}):
             self.assertFalse(mailbox._credential("GMAIL_USER"))
         with patch.object(db, "PERSON", ""), patch.dict("os.environ", {"GMAIL_USER": "owner@example.com"}):
             self.assertEqual(mailbox._credential("GMAIL_USER"), "owner@example.com")
